@@ -1,3 +1,9 @@
+## [1.1.10](https://github.com/ExaDev/cosmiconfig-extends/compare/v1.1.9...v1.1.10) (2026-12-26)
+
+### Continuous Integration
+
+* run on GitHub-hosted runners ([874559f](https://github.com/ExaDev/cosmiconfig-extends/commit/874559fc150cc3f6dbf2f9c998d22416f33cb3c4))
+
 ## [1.1.9](https://github.com/ExaDev/cosmiconfig-extends/compare/v1.1.8...v1.1.9) (2026-11-23)
 
 ### Bug Fixes
